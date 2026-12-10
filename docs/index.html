@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz@6..96&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet"><title>Documentation – Saree Shopify theme</title><meta name="description" content="Set up and customize the Saree Shopify theme."><link rel="stylesheet" href="/saree-theme/style.css"></head><body>
+<header class="site"><a class="brand" href="/saree-theme/">Saree</a><nav><a href="/saree-theme/docs/">Documentation</a><a href="/saree-theme/support/">Support</a></nav></header>
+<main>
+<h1>Documentation</h1>
+<p class="lede">Everything you need to set up Saree. Open the theme editor from <strong>Online Store &rarr; Themes &rarr; Customize</strong>. Every option below lives there; no code changes are needed.</p>
+<ul class="toc">
+<li><a href="#install">Install</a></li><li><a href="#settings">Theme settings</a></li><li><a href="#header">Header and menus</a></li><li><a href="#footer">Footer</a></li><li><a href="#home">Home page sections</a></li><li><a href="#product">Product pages</a></li><li><a href="#collection">Collections and filters</a></li><li><a href="#cart">Cart</a></li><li><a href="#search">Search</a></li><li><a href="#motion">Motion</a></li><li><a href="#markets">Countries and languages</a></li><li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="install">Install</h2>
+<p>In the Shopify admin, go to <strong>Online Store &rarr; Themes</strong>, find Saree in the Theme Store and select <strong>Try theme</strong>. Customize it, then buy and publish it when you're ready. Your products, collections and pages carry over from your current theme; section content doesn't.</p>
+
+<h2 id="settings">Theme settings</h2>
+<p>Open <strong>Theme settings</strong> (the gear icon) in the editor.</p>
+<table>
+<tr><th>Logo</th><td>Upload a logo of any shape and set its width. Without a logo, the store name shows in the heading font. Add a 32 x 32px .png favicon here too.</td></tr>
+<tr><th>Colors</th><td>Saree uses color schemes. Each scheme sets background, text, secondary text, borders, accent, button and sale price colors. Every section has a color scheme setting, so you can alternate light and dark sections.</td></tr>
+<tr><th>Typography</th><td>Choose heading and body fonts from Shopify's font library, set their size and optionally use uppercase headings.</td></tr>
+<tr><th>Layout</th><td>Page width, side margin, grid gap and corner radius.</td></tr>
+<tr><th>Product cards</th><td>Image ratio, second image on hover, vendor, color swatches, editorial index numbers (01, 02…) and quick add.</td></tr>
+<tr><th>Cart</th><td>Choose a cart drawer or cart page, show a cart note, and pick a collection to suggest when the cart is empty.</td></tr>
+<tr><th>Social media</th><td>Add links to your accounts. Icons appear in the footer and mobile menu.</td></tr>
+</table>
+
+<h2 id="header">Header and menus</h2>
+<p>The header uses your <strong>main-menu</strong> by default. Edit menus in <strong>Content &rarr; Menus</strong>. Nest items two levels deep to create dropdowns.</p>
+<ul>
+<li><strong>Layout:</strong> logo in the center with the menu on the left, or logo on the left with the menu in the center.</li>
+<li><strong>Show header over the first section:</strong> makes the header transparent over the home page hero. Set the text color to match your image.</li>
+<li><strong>Menu image:</strong> add a <em>Menu image</em> block, type the exact name of a top-level menu item (such as <code>Women</code>), and upload a 4:5 image. It appears in that item's dropdown.</li>
+<li><strong>Announcement bar:</strong> add up to 6 messages. They rotate automatically and pause on hover.</li>
+</ul>
+
+<h2 id="footer">Footer</h2>
+<p>Add <em>Brand information</em> (email signup, social media icons and Follow on Shop), <em>Menu</em> and <em>Text</em> blocks. The large wordmark uses your store name unless you enter custom text. Payment icons come from your enabled payment methods.</p>
+
+<h2 id="home">Home page sections</h2>
+<table>
+<tr><th>Hero</th><td>Full-screen image, two side-by-side images or a looping video. Each line break in the heading becomes an animated line. Use the image focal point in the image picker to control cropping.</td></tr>
+<tr><th>Scrolling text</th><td>A continuously scrolling row of short phrases. Set speed, size and direction, and make any phrase italic.</td></tr>
+<tr><th>Featured collection</th><td>Products from one collection as a carousel or grid.</td></tr>
+<tr><th>Shoppable image</th><td>An image with clickable points. Add a <em>Product point</em> block per item and set its horizontal and vertical position in percent.</td></tr>
+<tr><th>Collection list</th><td>Three layouts: an index list of large titles with an image preview on hover, image tiles, or tiles with text over the image.</td></tr>
+<tr><th>Image with text</th><td>An image beside text, with an optional smaller detail image overlapping the corner.</td></tr>
+<tr><th>Rich text, Multicolumn, Testimonials</th><td>Statements, feature columns and customer quotes.</td></tr>
+<tr><th>Featured product</th><td>One product with variant picker and buy buttons, including app blocks.</td></tr>
+<tr><th>Email signup, Video, Blog posts, Collapsible content</th><td>Newsletter signup, Shopify-hosted or YouTube/Vimeo video, latest articles, and FAQs.</td></tr>
+<tr><th>Custom Liquid, Apps</th><td>Add app snippets or your own code.</td></tr>
+</table>
+
+<h2 id="product">Product pages</h2>
+<p>Every element in the <em>Product information</em> section is a block you can reorder or remove: vendor, title, price, variant picker, buy buttons, inventory status, pickup availability, description, fit and fabric, collapsible rows, share, complementary products, Custom Liquid and app blocks.</p>
+<ul>
+<li><strong>Gallery layout:</strong> <em>Editorial</em> alternates full-width and paired images on large screens; <em>Stacked</em> shows one image per row. On mobile, the gallery becomes a swipeable carousel. Select an image to view it full screen.</li>
+<li><strong>Variant images:</strong> assign an image to each variant in the product admin. Selecting the variant brings its image to the top of the gallery.</li>
+<li><strong>Swatches:</strong> to show color swatches, use a product option connected to a category metafield, such as Color, with swatch colors or images defined in <strong>Content &rarr; Metaobjects</strong>.</li>
+<li><strong>Fit and fabric:</strong> up to four label and value pairs. Connect each value to a product metafield (the database icon next to the field) to show different details per product.</li>
+<li><strong>Size guide:</strong> in the variant picker block, choose a page that contains your size chart.</li>
+<li><strong>Complementary products:</strong> choose them in the <a href="https://apps.shopify.com/search-and-discovery" rel="nofollow">Search and Discovery</a> app.</li>
+<li><strong>Sticky add to cart bar:</strong> appears once the main add to cart button scrolls out of view. Turn it off in the section settings.</li>
+<li><strong>Gift cards:</strong> the buy buttons block can show a recipient form so customers can send a gift card on a chosen date with a message.</li>
+</ul>
+
+<h2 id="collection">Collections and filters</h2>
+<ul>
+<li><strong>Grid layout:</strong> <em>Editorial</em> enlarges every seventh product into a feature tile on large screens; <em>Uniform</em> keeps all cards the same size. Shoppers can switch between 2, 3 and 4 columns.</li>
+<li><strong>Filters:</strong> set up filters such as availability, price, size and color in the Search and Discovery app. Color filters show as swatches.</li>
+<li><strong>Sorting and pagination:</strong> turn sorting on or off and choose how many products show per page.</li>
+</ul>
+
+<h2 id="cart">Cart</h2>
+<p>The cart drawer and cart page show discounts, subscription details, unit prices and a tax note. Accelerated checkout buttons such as Shop Pay appear automatically when you enable those payment methods in <strong>Settings &rarr; Payments</strong>.</p>
+
+<h2 id="search">Search</h2>
+<p>Search opens as an overlay with suggestions for products, collections, pages and articles as customers type. Turn suggestions off in <strong>Theme settings &rarr; Search</strong>.</p>
+
+<h2 id="motion">Motion</h2>
+<p>In <strong>Theme settings &rarr; Motion</strong> you can turn scroll reveals and page transitions on or off and set the speed. Animations switch off automatically for visitors who have reduced motion turned on in their device settings.</p>
+
+<h2 id="markets">Countries and languages</h2>
+<p>When you sell in several countries or languages through <strong>Settings &rarr; Markets</strong>, country and language selectors appear in the footer, mobile menu and, optionally, the announcement bar.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do I update Saree?</h3>
+<p>When an update is released, Shopify shows it in <strong>Online Store &rarr; Themes</strong>. Updating creates a new copy with your settings carried over. Code edits you made aren't carried over.</p>
+<h3>My images are cropped badly.</h3>
+<p>Set a focal point on the image in the image picker, or change the image ratio setting in the section or in <strong>Theme settings &rarr; Product cards</strong>.</p>
+<h3>Where's the logo on my password page?</h3>
+<p>The password page uses the logo from <strong>Theme settings &rarr; Logo</strong>.</p>
+<p class="note">Still stuck? <a href="/saree-theme/support/">Contact support</a>. We reply within 2 business days.</p>
+</main>
+<footer>Saree, a Shopify theme for fashion and apparel brands. Support: <a href="mailto:projects.notime@gmail.com">projects.notime@gmail.com</a></footer></body></html>

@@ -1,0 +1,26 @@
+:root{--bg:#F4F1EC;--fg:#1A1817;--muted:#6B6560;--border:#D9D3CB;--accent:#8C3B26}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Instrument Sans",system-ui,-apple-system,sans-serif}
+a{color:var(--accent)}
+header.site{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;border-bottom:1px solid var(--border)}
+header.site a{color:var(--fg);text-decoration:none}
+.brand{font-family:"Bodoni Moda",Georgia,serif;font-size:1.5rem}
+nav a{margin-left:20px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+main{max-width:820px;margin:0 auto;padding:56px 24px 96px}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(2.5rem,6vw,4rem);margin:0 0 .4em}
+h2{font-size:2rem;margin:2.2em 0 .5em;padding-top:1em;border-top:1px solid var(--border)}
+h3{font-size:1.35rem;margin:1.6em 0 .4em}
+.lede{font-size:1.15rem;color:var(--muted)}
+.toc{columns:2;padding-left:1.2em}
+code{background:#E6E0D6;padding:1px 6px;border-radius:3px;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1em 0}
+th,td{text-align:left;border-bottom:1px solid var(--border);padding:8px 6px;vertical-align:top}
+form{display:grid;gap:16px;margin-top:24px}
+label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--border);background:transparent;font:inherit;color:inherit}
+textarea{min-height:160px}
+button{justify-self:start;padding:14px 28px;background:var(--fg);color:var(--bg);border:0;font:inherit;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.note{padding:16px 18px;border:1px solid var(--border);margin:1.5em 0}
+footer{border-top:1px solid var(--border);padding:24px;text-align:center;color:var(--muted);font-size:.85rem}
+@media (max-width:640px){.toc{columns:1}nav a{margin-left:12px}}
